@@ -1,0 +1,27 @@
+{
+  "equilibrium_strategy": {
+    "Aggressive": 0.3076923076923077,
+    "Cautious": 0.6923076923076923,
+    "Yield": 0.0,
+    "Stall": 0.0
+  },
+  "mixed_nash_value": -0.30769230769230793,
+  "decision_tests": {
+    "best_response, belief 'opp aggressive 90%'": {
+      "Cautious": 1.0
+    },
+    "best_response, belief 'opp cautious 90%'": {
+      "Aggressive": 1.0
+    },
+    "best_response, belief 'opp yields'": {
+      "Aggressive": 1.0
+    },
+    "nash": {
+      "Aggressive": 0.318,
+      "Cautious": 0.682
+    },
+    "maximin": {
+      "Cautious": 1.0
+    }
+  }
+}
