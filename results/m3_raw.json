@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "episodes": [
+    {
+      "strategy": "random",
+      "seed": 42,
+      "steps": 100,
+      "arrivals": 141,
+      "departures": 141,
+      "throughput": 141,
+      "mean_waiting_time": 0.8581560283687943,
+      "conflicts": 2,
+      "pair_opportunities": 51,
+      "conflict_rate": 0.0392156862745098,
+      "total_payoff": -89.0,
+      "units": {
+        "waiting_time": "simulation steps per arrived vehicle",
+        "throughput": "departed vehicles",
+        "payoff": "M1 payoff units",
+        "conflict_rate": "conflicting pair events / served pair opportunities"
+      }
+    },
+    {
+      "strategy": "traffic_light",
+      "seed": 42,
+      "steps": 100,
+      "arrivals": 141,
+      "departures": 98,
+      "throughput": 98,
+      "mean_waiting_time": 15.28368794326241,
+      "conflicts": 0,
+      "pair_opportunities": 0,
+      "conflict_rate": 0.0,
+      "total_payoff": 0.0,
+      "units": {
+        "waiting_time": "simulation steps per arrived vehicle",
+        "throughput": "departed vehicles",
+        "payoff": "M1 payoff units",
+        "conflict_rate": "conflicting pair events / served pair opportunities"
+      }
+    },
+    {
+      "strategy": "nash",
+      "seed": 42,
+      "steps": 100,
+      "arrivals": 141,
+      "departures": 141,
+      "throughput": 141,
+      "mean_waiting_time": 0.8581560283687943,
+      "conflicts": 6,
+      "pair_opportunities": 51,
+      "conflict_rate": 0.11764705882352941,
+      "total_payoff": 125.0,
+      "units": {
+        "waiting_time": "simulation steps per arrived vehicle",
+        "throughput": "departed vehicles",
+        "payoff": "M1 payoff units",
+        "conflict_rate": "conflicting pair events / served pair opportunities"
+      }
+    },
+    {
+      "strategy": "learning",
+      "seed": 42,
+      "steps": 100,
+      "arrivals": 141,
+      "departures": 141,
+      "throughput": 141,
+      "mean_waiting_time": 0.8581560283687943,
+      "conflicts": 2,
+      "pair_opportunities": 51,
+      "conflict_rate": 0.0392156862745098,
+      "total_payoff": 257.0,
+      "units": {
+        "waiting_time": "simulation steps per arrived vehicle",
+        "throughput": "departed vehicles",
+        "payoff": "M1 payoff units",
+        "conflict_rate": "conflicting pair events / served pair opportunities"
+      }
+    }
+  ],
+  "metric_definitions": {
+    "mean_waiting_time": "sum of accumulated queue steps / arrived vehicles (including vehicles still queued)",
+    "throughput": "count of departed vehicles during the episode",
+    "conflict_rate": "conflicting pair events / max(1, pair_opportunities)",
+    "total_payoff": "sum of individual M1 payoff values for departures"
+  }
+}
