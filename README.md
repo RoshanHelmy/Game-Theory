@@ -11,3 +11,15 @@ Run: pip install numpy pandas matplotlib nashpy ; python run_member1.py
 - learning.py       : FictitiousPlayLearner.choose(), .update(opponent_action)
 - Member2_report_sections.md : report text for sections 7-9
 Run: python extensive_form.py ; python beliefs.py ; python learning.py
+
+# Member 3: Agents, environment and simulation
+
+- `agents.py` : `CarAgent`, `IntersectionAgent`, and adapters for M1 decisions and M2 beliefs/learning
+- `env.py` : seeded arrivals, FIFO queues, signal phases, conflict resolution, departures, waiting time and payoff accounting
+- `run_simulation.py` : runs `random`, `traffic_light`, `nash`, or `learning`; saves episode summaries to `results/`
+- `results/m3_raw.json` : reproducible raw results and M4 handoff metrics
+- `tests/test_m3_smoke.py` : determinism, adapter, belief guard and conflict checks
+- `docs/m3_report.md` : M3 system design, simulation and results handoff
+
+Run: `python -m unittest discover -s tests -v`; `python run_simulation.py --scenario all --seed 42 --output results/m3_raw.json`
+
